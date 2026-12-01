@@ -1,0 +1,50 @@
+{
+  "repo": "ASUS-TUF-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS TUF Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS TUF Intel (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "tuf"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/TUF/FX503 FX63 Series",
+      "slug": "asus-tuf-fx503-fx63-series-efi",
+      "title_en": "ASUS TUF FX503 FX63 Series",
+      "folder": "ASUS-TUF-FX503-FX63-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/TUF/FX504 FX80 Series",
+      "slug": "asus-tuf-fx504-fx80-series-efi",
+      "title_en": "ASUS TUF FX504 FX80 Series",
+      "folder": "ASUS-TUF-FX504-FX80-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/TUF/FX505 FX86 FX95 Series",
+      "slug": "asus-tuf-fx505-fx86-fx95-series-efi",
+      "title_en": "ASUS TUF FX505 FX86 FX95 Series",
+      "folder": "ASUS-TUF-FX505-FX86-FX95-Series",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/TUF/FX506 F15 Series",
+      "slug": "asus-tuf-fx506-f15-series-efi",
+      "title_en": "ASUS TUF FX506 F15 Series",
+      "folder": "ASUS-TUF-FX506-F15-Series",
+      "version": "1.0.8"
+    }
+  ]
+}
