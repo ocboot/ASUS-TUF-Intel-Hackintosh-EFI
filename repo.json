@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "ASUS TUF Intel",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS TUF Intel (4 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for ASUS TUF Intel Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
