@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **ASUS TUF FX503 FX63 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX503-FX63-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx503-fx63-series-efi/)
-- **ASUS TUF FX504 FX80 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX504-FX80-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx504-fx80-series-efi/)
-- **ASUS TUF FX505 FX86 FX95 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX505-FX86-FX95-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx505-fx86-fx95-series-efi/)
-- **ASUS TUF FX506 F15 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX506-F15-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx506-f15-series-efi/)
+- **ASUS TUF FX503 FX63 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX503-FX63-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx503-fx63-series-hackintosh-efi/)
+- **ASUS TUF FX504 FX80 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX504-FX80-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx504-fx80-series-hackintosh-efi/)
+- **ASUS TUF FX505 FX86 FX95 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX505-FX86-FX95-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx505-fx86-fx95-series-hackintosh-efi/)
+- **ASUS TUF FX506 F15 Series** — [EFI Download](https://github.com/ocboot/ASUS-TUF-Intel-Hackintosh-EFI/releases/download/latest/ASUS-TUF-FX506-F15-Series-EFI.7z) · [Details](https://ocboot.com/asus-tuf-fx506-f15-series-hackintosh-efi/)
 
 ## Installation Guide
 
